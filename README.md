@@ -1,3 +1,3 @@
 # Hello Guys
 
-I am practing for git
+I am practising for git
